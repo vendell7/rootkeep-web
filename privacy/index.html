@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zásady ochrany soukromí – Rootkeep</title>
+<meta name="robots" content="index, follow">
+<style>
+  :root { --bg:#F5F0E8; --surface:#FDF8F0; --primary:#6B3A2A; --text:#2C1810; --muted:#6B4C3B; --border:#D2B48C; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 Georgia, "Times New Roman", serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:28px 28px 12px; }
+  h1 { color:var(--primary); font-size:1.9em; line-height:1.2; margin:0 0 8px; }
+  h2 { color:var(--primary); font-size:1.25em; margin:32px 0 8px; border-bottom:1px solid var(--border); padding-bottom:4px; }
+  h3 { font-size:1.05em; margin:20px 0 4px; }
+  .meta { color:var(--muted); margin:0 0 20px; }
+  .lang { text-align:right; margin:0 0 12px; }
+  a { color:var(--primary); }
+  ul { padding-left:22px; }
+  li { margin:4px 0; }
+  .summary { background:#F2E6D3; border-left:4px solid var(--primary); padding:12px 16px; border-radius:6px; }
+</style>
+</head>
+<body>
+<main>
+<p class="lang"><a href="en.html" hreflang="en">English</a></p>
+<div class="card">
+<h1>Zásady ochrany soukromí aplikace Rootkeep</h1>
+<p class="meta">
+  Platné od 17. 12. 2026 (verze aplikace 1.0.0+153)<br>
+  Provozovatel: <strong>[JMÉNO PROVOZOVATELE]</strong><br>
+  Kontakt: <a href="mailto:[KONTAKTNÍ E-MAIL]">[KONTAKTNÍ E-MAIL]</a>
+</p>
+
+<h2>1. Stručně</h2>
+<div class="summary">
+<p>Rootkeep je aplikace pro rodinné rodokmeny, fotoalba a vzpomínky. <strong>Všechno, co do ní zapíšete, zůstává ve vašem telefonu.</strong> Aplikace nemá uživatelské účty, reklamu, analytiku ani hlášení pádů a provozovatel nemá žádný server, na který by se váš rodokmen ukládal. Data opustí telefon jen tehdy, když je sami odešlete, a několik funkcí (mapa, hledání adres) se připojuje k internetu způsobem popsaným níže.</p>
+</div>
+
+<h2>2. Co aplikace ukládá v zařízení</h2>
+<p>Podle toho, co sami zadáte nebo naimportujete:</p>
+<ul>
+  <li>jména, data a místa narození, sňatků a úmrtí, rodinné a jiné vztahy, životopisy a poznámky;</li>
+  <li>fotografie, videa, zvukové nahrávky a jejich přiřazení k osobám;</li>
+  <li>dobrovolně zapsané údaje o zdraví, víře, původu nebo genetice;</li>
+  <li>údaje o žijících osobách včetně dětí;</li>
+  <li>nastavení aplikace a mezipaměť mapových podkladů a výsledků hledání.</li>
+</ul>
+<p><strong>Zabezpečení:</strong> databáze je šifrovaná (SQLCipher, AES-256) a šifrované jsou i fotografie, videa a nahrávky uložené v aplikaci. Klíč leží v zabezpečeném úložišti telefonu (Android Keystore, iOS Keychain) a chrání ho váš PIN, případně otisk prstu nebo obličej. Data aplikace jsou vyřazena ze systémové zálohy Androidu i iCloudu, aby se rodokmen nekopíroval do cloudu bez vašeho vědomí. Fotografie, které zůstávají v galerii telefonu, aplikace nemění.</p>
+
+<h2>3. Kdy se aplikace připojuje k internetu</h2>
+<h3>Mapa</h3>
+<p>Při zobrazení mapy aplikace stahuje mapové podklady (dlaždice) ze serverů OpenStreetMap, nebo ze služby Stadia Maps, pokud si tento styl zvolíte a vložíte vlastní klíč. Poskytovatel přitom vidí vaši IP adresu, běžné technické údaje spojení a to, kterou část mapy si prohlížíte. Necháte-li mapu vystředit podle polohy telefonu, mohou zobrazené dlaždice prozradit přibližnou polohu.</p>
+<h3>Hledání adres</h3>
+<p>Jen když výslovně stisknete tlačítko hledání, odešle se hledaný text službě Nominatim (OpenStreetMap Foundation). Jen když výslovně spustíte převod bodu na mapě na adresu, odešlou se zvolené souřadnice. Aplikace se službě představí pouze názvem aplikace, bez vašich osobních údajů. Výsledky se ukládají jen v telefonu. Našeptávání obcí a určení místa z fotografií probíhá bez internetu.</p>
+<h3>Externí odkazy</h3>
+<p>Odkazy na archivy, matriky a jiné prameny se otevírají ve vašem prohlížeči. Další zpracování se řídí zásadami navštíveného webu.</p>
+<h3>Co se na internet neposílá</h3>
+<p>Skener starých fotografií, čtení QR kódů, úpravy fotek a sestavení knih a kronik probíhají výhradně v telefonu. Aplikace neobsahuje knihovny Google Firebase ani ML Kit a písma má přibalená, nic nestahuje.</p>
+
+<h2>4. Sdílení, exporty a zálohy</h2>
+<p>Data opustí aplikaci jen na váš pokyn, například:</p>
+<ul>
+  <li>při Setkání rodokmenů nebo sdílení osoby přes QR kód, textový kód či soubor <code>.strom</code>/<code>.stromos</code>; přenos probíhá přímo mezi vámi a druhou osobou, ne přes server provozovatele;</li>
+  <li>při uložení nebo odeslání zálohy <code>.rod</code>;</li>
+  <li>při exportu Životopisu, kroniky nebo alba do PDF a při jeho odeslání jiné aplikaci, tiskárně či cloudovému úložišti, které zvolíte.</li>
+</ul>
+<p>Zálohy jsou šifrované (AES-256-GCM) heslem nebo rodinným klíčem, které provozovatel nezná a nemůže obnovit. PDF a jiné exporty šifrované nejsou – zacházejte s nimi jako s citlivými dokumenty.</p>
+<p>Při sdílení aplikace automaticky chrání žijící osoby (posílá jen obec, ne přesnou adresu či souřadnice; nikdy údaje o zdraví, víře, původu či DNA), žijící děti, osoby a položky, které jste zamkli, a fotografie, na kterých jsou chráněné osoby. Před odesláním vždy ukáže, co přesně odchází. Za to, že máte právo údaje dalších lidí sdílet, odpovídáte vy.</p>
+
+<h2>5. Oprávnění</h2>
+<ul>
+  <li><strong>Fotoaparát</strong> – focení a skenování fotografií a QR kódů; snímky se zpracují jen v telefonu.</li>
+  <li><strong>Fotografie a soubory</strong> – výběr fotografií, videí a dokumentů, které do aplikace přidáte.</li>
+  <li><strong>Mikrofon, oznámení a služba na popředí</strong> – nahrávání vzpomínek, aby nahrávku systém nepřerušil.</li>
+  <li><strong>Poloha</strong> – jen když sami vystředíte mapu nebo zakreslujete místo; aplikace polohu nesleduje na pozadí.</li>
+  <li><strong>Biometrika</strong> – odemknutí přes systém telefonu; aplikace otisk prstu ani obraz obličeje nikdy nedostane.</li>
+</ul>
+<p>Když oprávnění nepovolíte, nebude fungovat jen příslušná funkce.</p>
+
+<h2>6. Nákup aplikace a Google Play</h2>
+<p>Aplikaci prodává a platbu zpracovává Google Play podle <a href="https://policies.google.com/privacy">zásad ochrany soukromí Googlu</a>. Provozovatel od Googlu dostává jen přehledy prodejů (např. číslo objednávky, zemi a cenu), nikdy vaše platební údaje. Google může jako provozovatel obchodu shromažďovat vlastní údaje o instalacích a fungování aplikací; to se řídí jeho zásadami.</p>
+
+<h2>7. Uchování a výmaz</h2>
+<p>Data zůstávají v telefonu, dokud je nesmažete. Osoby, fotografie i celé rodokmeny lze smazat přímo v aplikaci; odinstalace aplikace smaže její data v telefonu. Zálohy a exporty, které jste uložili jinam nebo komukoli poslali, musíte smazat tam, kde jsou.</p>
+<p>Protože provozovatel vaše data nemá, nemůže je za vás ani zobrazit, opravit či smazat – to máte plně v rukou v aplikaci. S dotazy se můžete obrátit na kontakt výše. Máte také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
+
+<h2>8. Děti</h2>
+<p>Aplikace není určena dětem. Kdo do rodokmenu zapisuje údaje dětí, odpovídá za to, že to smí. Aplikace žijící nezletilé při sdílení chrání přísnějším pravidlem, ale nenahrazuje souhlas jejich rodičů.</p>
+
+<h2>9. Změny zásad</h2>
+<p>Pokud se změní to, jak aplikace pracuje s daty nebo s internetem, upravíme tyto zásady a datum jejich platnosti nahoře.</p>
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Rootkeep</title>
+<meta name="robots" content="index, follow">
+<style>
+  :root { --bg:#F5F0E8; --surface:#FDF8F0; --primary:#6B3A2A; --text:#2C1810; --muted:#6B4C3B; --border:#D2B48C; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 Georgia, "Times New Roman", serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:28px 28px 12px; }
+  h1 { color:var(--primary); font-size:1.9em; line-height:1.2; margin:0 0 8px; }
+  h2 { color:var(--primary); font-size:1.25em; margin:32px 0 8px; border-bottom:1px solid var(--border); padding-bottom:4px; }
+  h3 { font-size:1.05em; margin:20px 0 4px; }
+  .meta { color:var(--muted); margin:0 0 20px; }
+  .lang { text-align:right; margin:0 0 12px; }
+  a { color:var(--primary); }
+  ul { padding-left:22px; }
+  li { margin:4px 0; }
+  .summary { background:#F2E6D3; border-left:4px solid var(--primary); padding:12px 16px; border-radius:6px; }
+</style>
+</head>
+<body>
+<main>
+<p class="lang"><a href="index.html" hreflang="cs">Česky</a></p>
+<div class="card">
+<h1>Rootkeep Privacy Policy</h1>
+<p class="meta">
+  Effective 17 December 2026 (app version 1.0.0+153)<br>
+  Operator: <strong>[OPERATOR NAME]</strong><br>
+  Contact: <a href="mailto:[CONTACT E-MAIL]">[CONTACT E-MAIL]</a>
+</p>
+
+<h2>1. In short</h2>
+<div class="summary">
+<p>Rootkeep is an app for family trees, photo albums and memories. <strong>Everything you enter stays on your phone.</strong> The app has no user accounts, no ads, no analytics and no crash reporting, and the operator runs no server that stores your family tree. Data leaves your phone only when you send it yourself, and a few features (map, address search) connect to the internet as described below.</p>
+</div>
+
+<h2>2. What the app stores on your device</h2>
+<p>Depending on what you enter or import:</p>
+<ul>
+  <li>names, dates and places of birth, marriage and death, family and other relationships, life stories and notes;</li>
+  <li>photos, videos, audio recordings and the people tagged in them;</li>
+  <li>information about health, religion, origin or genetics that you choose to record;</li>
+  <li>information about living people, including children;</li>
+  <li>app settings and a cache of map tiles and search results.</li>
+</ul>
+<p><strong>Security:</strong> the database is encrypted (SQLCipher, AES-256), and so are the photos, videos and recordings stored in the app. The key is kept in the phone's secure storage (Android Keystore, iOS Keychain) and protected by your PIN, fingerprint or face. App data is excluded from Android system backup and from iCloud, so your family tree is not copied to the cloud without your knowledge. Photos that remain in your phone's gallery are never modified.</p>
+
+<h2>3. When the app connects to the internet</h2>
+<h3>Map</h3>
+<p>When you view the map, the app downloads map tiles from OpenStreetMap servers, or from Stadia Maps if you choose that style and enter your own key. The provider sees your IP address, ordinary connection data and which part of the map you are viewing. If you centre the map on your phone's location, the tiles may reveal your approximate location.</p>
+<h3>Address search</h3>
+<p>Only when you explicitly tap search is your search text sent to Nominatim (OpenStreetMap Foundation). Only when you explicitly convert a map point to an address are the chosen coordinates sent. The app identifies itself to the service by its name only, without any personal data. Results are stored only on your phone. Place suggestions and placing photos on the map work offline.</p>
+<h3>External links</h3>
+<p>Links to archives, registers and other sources open in your browser. Further processing is governed by the policies of the website you visit.</p>
+<h3>What is never sent</h3>
+<p>The old-photo scanner, QR code reading, photo enhancement and the creation of books and chronicles run entirely on your phone. The app contains no Google Firebase or ML Kit libraries, and its fonts are bundled – nothing is downloaded.</p>
+
+<h2>4. Sharing, exports and backups</h2>
+<p>Data leaves the app only on your instruction, for example:</p>
+<ul>
+  <li>during a family tree meeting or when sharing a person by QR code, text code or a <code>.strom</code>/<code>.stromos</code> file; the transfer goes directly between you and the other person, not through any server of the operator;</li>
+  <li>when you save or send a <code>.rod</code> backup;</li>
+  <li>when you export a biography, chronicle or album to PDF and send it to another app, printer or cloud storage of your choice.</li>
+</ul>
+<p>Backups are encrypted (AES-256-GCM) with a password or family key that the operator does not know and cannot recover. PDFs and other exports are not encrypted – treat them as sensitive documents.</p>
+<p>When sharing, the app automatically protects living people (only the town is sent, never the exact address or coordinates, and never health, religion, origin or DNA data), living children, people and items you have locked, and photos showing protected people. It always shows you exactly what will be sent. You are responsible for having the right to share other people's information.</p>
+
+<h2>5. Permissions</h2>
+<ul>
+  <li><strong>Camera</strong> – taking and scanning photos and QR codes; images are processed on the phone only.</li>
+  <li><strong>Photos and files</strong> – choosing the photos, videos and documents you add to the app.</li>
+  <li><strong>Microphone, notifications and foreground service</strong> – recording memories without the system interrupting the recording.</li>
+  <li><strong>Location</strong> – only when you centre the map or mark a place yourself; the app never tracks your location in the background.</li>
+  <li><strong>Biometrics</strong> – unlocking through the phone's system; the app never receives your fingerprint or face image.</li>
+</ul>
+<p>If you deny a permission, only the related feature will not work.</p>
+
+<h2>6. Purchase and Google Play</h2>
+<p>The app is sold and payment is processed by Google Play under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. The operator receives only sales reports from Google (such as order number, country and price), never your payment details. As the store operator, Google may collect its own data about app installs and performance; this is governed by Google's policies.</p>
+
+<h2>7. Retention and deletion</h2>
+<p>Data stays on your phone until you delete it. People, photos and whole family trees can be deleted directly in the app; uninstalling the app deletes its data on the phone. Backups and exports you have saved elsewhere or sent to anyone must be deleted where they are.</p>
+<p>Because the operator does not hold your data, it cannot view, correct or delete it for you – you have full control in the app. You can send questions to the contact above. You also have the right to lodge a complaint with a data protection authority, in the Czech Republic the Office for Personal Data Protection (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
+
+<h2>8. Children</h2>
+<p>The app is not intended for children. Anyone who records children's information in a family tree is responsible for being allowed to do so. The app protects living minors with stricter sharing rules, but this does not replace their parents' consent.</p>
+
+<h2>9. Changes</h2>
+<p>If the way the app handles data or connects to the internet changes, we will update this policy and its effective date above.</p>
+</div>
+</main>
+</body>
+</html>
