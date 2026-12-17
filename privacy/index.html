@@ -47,7 +47,8 @@
   <li>údaje o žijících osobách včetně dětí;</li>
   <li>nastavení aplikace a mezipaměť mapových podkladů a výsledků hledání.</li>
 </ul>
-<p><strong>Zabezpečení:</strong> databáze je šifrovaná (SQLCipher, AES-256) a šifrované jsou i fotografie, videa a nahrávky uložené v aplikaci. Klíč leží v zabezpečeném úložišti telefonu (Android Keystore, iOS Keychain) a chrání ho váš PIN, případně otisk prstu nebo obličej. Data aplikace jsou vyřazena ze systémové zálohy Androidu i iCloudu, aby se rodokmen nekopíroval do cloudu bez vašeho vědomí. Fotografie, které zůstávají v galerii telefonu, aplikace nemění.</p>
+<p><strong>Zabezpečení:</strong> databáze je šifrovaná (SQLCipher, AES-256) a šifrované jsou i fotografie, videa a nahrávky uložené v aplikaci. Klíč leží v zabezpečeném úložišti telefonu (Android Keystore, iOS Keychain) a chrání ho váš PIN, případně otisk prstu nebo obličej. Fotografie, které zůstávají v galerii telefonu, aplikace nemění.</p>
+<p><strong>Přechod na nový telefon:</strong> data aplikace záměrně nejsou součástí automatické zálohy telefonu (záloha Google v Androidu ani iCloud). Šifrovací klíč nikdy neopouští telefon, takže na jiném zařízení by se zkopírovaná data stejně nedala otevřít – a rodokmen se tak ani nekopíruje do cloudu bez vašeho vědomí. Při výměně nebo obnově telefonu proto Rootkeep data sám nepřenese. Vytvořte si v aplikaci zálohu (<em>Nastavení → Záloha a obnova</em>), uložte ji mimo telefon a v novém telefonu ji obnovte.</p>
 
 <h2>3. Kdy se aplikace připojuje k internetu</h2>
 <h3>Mapa</h3>
