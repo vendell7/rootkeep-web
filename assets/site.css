@@ -36,11 +36,12 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .site-nav .lang { color: var(--muted); }
 
 /* Úvodní pás */
-.hero { background: var(--primary); color: var(--surface); }
-.hero .wrap { padding-top: 72px; padding-bottom: 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
-.hero-text { flex: 999 1 460px; min-width: 0; }
-.hero-art { flex: 1 1 300px; display: flex; justify-content: center; }
-.hero-art img { width: 100%; max-width: 400px; aspect-ratio: 1 / 1; }
+.hero, .doc-hero { position: relative; overflow: hidden; background: #6A3728; color: var(--surface); }
+/* Rytina dubu s kořeny (Higgsfield, 2026-12-19); levá strana obrázku má stejnou barvu jako pás. */
+.hero::before, .doc-hero::before { content: ""; position: absolute; inset: 0; background: url("img/hero-engraving.webp") right bottom / auto 100% no-repeat; pointer-events: none; }
+.hero .wrap, .doc-hero .wrap { position: relative; }
+.hero .wrap { min-height: 540px; padding-top: 80px; padding-bottom: 120px; display: flex; align-items: center; }
+.hero-text { max-width: 600px; }
 .eyebrow { margin: 0 0 18px; font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #E9C9A0; }
 .hero h1 { margin: 0 0 22px; font-family: var(--display); font-size: clamp(38px, 6vw, 58px); line-height: 1.08; font-weight: 700; }
 .hero .lead { margin: 0 0 34px; font-size: 21px; line-height: 1.6; color: #F3E3CC; max-width: 560px; }
@@ -94,8 +95,11 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .foot-legal { margin-top: 12px !important; }
 
 /* Právní stránky */
-.doc-hero { background: var(--primary); color: var(--surface); }
 .doc-hero .wrap { padding-top: 48px; padding-bottom: 44px; }
+.doc-hero .wrap > * { max-width: 760px; }
+@media (max-width: 900px) {
+  .hero::before, .doc-hero::before { opacity: 0.28; }
+}
 .doc-hero h1 { margin: 0 0 14px; font-family: var(--display); font-size: clamp(32px, 5vw, 46px); line-height: 1.1; }
 .doc-hero .meta { margin: 0; font-size: 16px; line-height: 1.7; color: #F3E3CC; }
 .doc-hero .meta a { color: var(--surface); }
@@ -116,5 +120,5 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 @media (max-width: 560px) {
   .doc { padding: 24px 20px 12px; }
   .privacy-band > div { padding: 32px 22px; }
-  .hero .wrap { padding-top: 48px; padding-bottom: 56px; }
+  .hero .wrap { min-height: 0; padding-top: 48px; padding-bottom: 64px; }
 }
