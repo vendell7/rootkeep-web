@@ -4,42 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zásady ochrany soukromí – Rootkeep</title>
+<meta name="description" content="Zásady ochrany soukromí aplikace Rootkeep">
 <meta name="robots" content="index, follow">
-<style>
-  :root { --bg:#F5F0E8; --surface:#FDF8F0; --primary:#6B3A2A; --text:#2C1810; --muted:#6B4C3B; --border:#D2B48C; }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 Georgia, "Times New Roman", serif; }
-  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
-  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:28px 28px 12px; }
-  h1 { color:var(--primary); font-size:1.9em; line-height:1.2; margin:0 0 8px; }
-  h2 { color:var(--primary); font-size:1.25em; margin:32px 0 8px; border-bottom:1px solid var(--border); padding-bottom:4px; }
-  h3 { font-size:1.05em; margin:20px 0 4px; }
-  .meta { color:var(--muted); margin:0 0 20px; }
-  .lang { text-align:right; margin:0 0 12px; }
-  a { color:var(--primary); }
-  ul { padding-left:22px; }
-  li { margin:4px 0; }
-  .summary { background:#F2E6D3; border-left:4px solid var(--primary); padding:12px 16px; border-radius:6px; }
-</style>
+<meta name="theme-color" content="#6B3A2A">
+<link rel="canonical" href="https://rootkeep.net/privacy/">
+<link rel="alternate" hreflang="cs" href="https://rootkeep.net/privacy/">
+<link rel="alternate" hreflang="en" href="https://rootkeep.net/privacy/en.html">
+<link rel="alternate" hreflang="x-default" href="https://rootkeep.net/privacy/">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/Lora-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<main>
-<p class="lang"><a href="en.html" hreflang="en">English</a></p>
-<div class="card">
-<h1>Zásady ochrany soukromí aplikace Rootkeep</h1>
-<p class="meta">
-  Platné od 17. 12. 2026 (verze aplikace 1.0.0+153)<br>
-  Provozovatel: <strong>Václav Vlček</strong><br>
-  Kontakt: <a href="mailto:kontakt@rootkeep.net">kontakt@rootkeep.net</a>
-</p>
-
-<h2>1. Stručně</h2>
+<a class="skip" href="#main">Přeskočit na obsah</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/img/emblem-small.webp" alt="" width="44" height="44"><span>Rootkeep</span></a>
+    <nav class="site-nav" aria-label="Právní stránky">
+      <a aria-current="page" href="../privacy/">Soukromí</a>
+      <a href="../terms/">Podmínky</a>
+      <a class="lang" href="en.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="doc-hero">
+  <div class="wrap">
+    <p class="eyebrow">Právní informace</p>
+    <h1>Zásady ochrany soukromí aplikace Rootkeep</h1>
+    <p class="meta">Platné od 17. 12. 2026 (verze aplikace 1.0.0+153) · Provozovatel: <strong>Václav Vlček</strong> · Kontakt: <a href="mailto:kontakt@rootkeep.net">kontakt@rootkeep.net</a></p>
+  </div>
+</section>
+<div class="wrap doc-body">
+  <nav class="toc" aria-label="Obsah">
+    <p>Obsah</p>
+    <ol>
+      <li><a href="#s1">Stručně</a></li>
+      <li><a href="#s2">Co aplikace ukládá v zařízení</a></li>
+      <li><a href="#s3">Kdy se aplikace připojuje k internetu</a></li>
+      <li><a href="#s4">Sdílení, exporty a zálohy</a></li>
+      <li><a href="#s5">Oprávnění</a></li>
+      <li><a href="#s6">Nákup aplikace a Google Play</a></li>
+      <li><a href="#s7">Uchování a výmaz</a></li>
+      <li><a href="#s8">Děti</a></li>
+      <li><a href="#s9">Změny zásad</a></li>
+    </ol>
+  </nav>
+  <article class="doc">
+<h2 id="s1">1. Stručně</h2>
 <div class="summary">
 <p>Rootkeep vznikl, aby rodiny měly kde bezpečně uchovat své příběhy, fotografie a vzpomínky – přehledně a v klidu, bez sociálních sítí a reklamy – a aby se postupně nevytratily z paměti a zůstaly i dalším generacím. Zároveň radí, kde hledat prameny k historii rodiny a stopy předků – v archivech, matrikách a dalších zdrojích. Vše je zašifrované a zůstává ve vašem telefonu – nikdo, ani my, k tomu nemá přístup. Co předáte příbuzným při Setkání rodokmenů, rozhodujete jen vy.</p>
 <p><strong>Všechno, co do aplikace zapíšete, zůstává ve vašem telefonu.</strong> Aplikace nemá uživatelské účty, reklamu, analytiku ani hlášení pádů a provozovatel nemá žádný server, na který by se váš rodokmen ukládal. Data opustí telefon jen tehdy, když je sami odešlete, a několik funkcí (mapa, hledání adres) se připojuje k internetu způsobem popsaným níže.</p>
 </div>
 
-<h2>2. Co aplikace ukládá v zařízení</h2>
+<h2 id="s2">2. Co aplikace ukládá v zařízení</h2>
 <p>Podle toho, co sami zadáte nebo naimportujete:</p>
 <ul>
   <li>jména, data a místa narození, sňatků a úmrtí, rodinné a jiné vztahy, životopisy a poznámky;</li>
@@ -51,7 +70,7 @@
 <p><strong>Zabezpečení:</strong> databáze je šifrovaná (SQLCipher, AES-256) a šifrované jsou i fotografie, videa a nahrávky uložené v aplikaci. Klíč leží v zabezpečeném úložišti telefonu (Android Keystore, iOS Keychain) a chrání ho váš PIN, případně otisk prstu nebo obličej. Fotografie, které zůstávají v galerii telefonu, aplikace nemění.</p>
 <p><strong>Přechod na nový telefon:</strong> data aplikace záměrně nejsou součástí automatické zálohy telefonu (záloha Google v Androidu ani iCloud). Šifrovací klíč nikdy neopouští telefon, takže na jiném zařízení by se zkopírovaná data stejně nedala otevřít – a rodokmen se tak ani nekopíruje do cloudu bez vašeho vědomí. Při výměně nebo obnově telefonu proto Rootkeep data sám nepřenese. Vytvořte si v aplikaci zálohu (<em>Nastavení → Záloha a obnova</em>), uložte ji mimo telefon a v novém telefonu ji obnovte.</p>
 
-<h2>3. Kdy se aplikace připojuje k internetu</h2>
+<h2 id="s3">3. Kdy se aplikace připojuje k internetu</h2>
 <h3>Mapa</h3>
 <p>Při zobrazení mapy aplikace stahuje mapové podklady (dlaždice) ze serverů OpenStreetMap, nebo ze služby Stadia Maps, pokud si tento styl zvolíte a vložíte vlastní klíč. Poskytovatel přitom vidí vaši IP adresu, běžné technické údaje spojení a to, kterou část mapy si prohlížíte. Necháte-li mapu vystředit podle polohy telefonu, mohou zobrazené dlaždice prozradit přibližnou polohu.</p>
 <h3>Hledání adres</h3>
@@ -61,7 +80,7 @@
 <h3>Co se na internet neposílá</h3>
 <p>Skener starých fotografií, čtení QR kódů, úpravy fotek a sestavení knih a kronik probíhají výhradně v telefonu. Aplikace neobsahuje knihovny Google Firebase ani ML Kit a písma má přibalená, nic nestahuje.</p>
 
-<h2>4. Sdílení, exporty a zálohy</h2>
+<h2 id="s4">4. Sdílení, exporty a zálohy</h2>
 <p>Data opustí aplikaci jen na váš pokyn, například:</p>
 <ul>
   <li>při Setkání rodokmenů nebo sdílení osoby přes QR kód, textový kód či soubor <code>.strom</code>/<code>.stromos</code>; přenos probíhá přímo mezi vámi a druhou osobou, ne přes server provozovatele;</li>
@@ -71,7 +90,7 @@
 <p>Zálohy jsou šifrované (AES-256-GCM) heslem nebo rodinným klíčem, které provozovatel nezná a nemůže obnovit. PDF a jiné exporty šifrované nejsou – zacházejte s nimi jako s citlivými dokumenty.</p>
 <p>Při sdílení aplikace automaticky chrání žijící osoby (posílá jen obec, ne přesnou adresu či souřadnice; nikdy údaje o zdraví, víře, původu či DNA), žijící děti, osoby a položky, které jste zamkli, a fotografie, na kterých jsou chráněné osoby. Před odesláním vždy ukáže, co přesně odchází. Za to, že máte právo údaje dalších lidí sdílet, odpovídáte vy.</p>
 
-<h2>5. Oprávnění</h2>
+<h2 id="s5">5. Oprávnění</h2>
 <ul>
   <li><strong>Fotoaparát</strong> – focení a skenování fotografií a QR kódů; snímky se zpracují jen v telefonu.</li>
   <li><strong>Fotografie a soubory</strong> – výběr fotografií, videí a dokumentů, které do aplikace přidáte.</li>
@@ -81,19 +100,33 @@
 </ul>
 <p>Když oprávnění nepovolíte, nebude fungovat jen příslušná funkce.</p>
 
-<h2>6. Nákup aplikace a Google Play</h2>
+<h2 id="s6">6. Nákup aplikace a Google Play</h2>
 <p>Aplikaci prodává a platbu zpracovává Google Play podle <a href="https://policies.google.com/privacy">zásad ochrany soukromí Googlu</a>. Provozovatel od Googlu dostává jen přehledy prodejů (např. číslo objednávky, zemi a cenu), nikdy vaše platební údaje. Google může jako provozovatel obchodu shromažďovat vlastní údaje o instalacích a fungování aplikací; to se řídí jeho zásadami.</p>
 
-<h2>7. Uchování a výmaz</h2>
+<h2 id="s7">7. Uchování a výmaz</h2>
 <p>Data zůstávají v telefonu, dokud je nesmažete. Osoby, fotografie i celé rodokmeny lze smazat přímo v aplikaci; odinstalace aplikace smaže její data v telefonu. Zálohy a exporty, které jste uložili jinam nebo komukoli poslali, musíte smazat tam, kde jsou.</p>
 <p>Protože provozovatel vaše data nemá, nemůže je za vás ani zobrazit, opravit či smazat – to máte plně v rukou v aplikaci. S dotazy se můžete obrátit na kontakt výše. Pokud byste měli pocit, že s vašimi údaji nezacházíme správně, napište nám prosím – rádi to vyřešíme. Zákon vám dává také právo obrátit se na Úřad pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
 
-<h2>8. Děti</h2>
+<h2 id="s8">8. Děti</h2>
 <p>Aplikace není určena dětem. Kdo do rodokmenu zapisuje údaje dětí, odpovídá za to, že to smí. Aplikace žijící nezletilé při sdílení chrání přísnějším pravidlem, ale nenahrazuje souhlas jejich rodičů.</p>
 
-<h2>9. Změny zásad</h2>
+<h2 id="s9">9. Změny zásad</h2>
 <p>Pokud se změní to, jak aplikace pracuje s daty nebo s internetem, upravíme tyto zásady a datum jejich platnosti nahoře.</p>
+  </article>
 </div>
 </main>
+<footer class="site-footer" id="kontakt">
+  <div class="wrap">
+    <div class="foot-brand">
+      <img src="../assets/img/emblem-small.webp" alt="" width="56" height="56">
+      <div><p class="name">Rootkeep</p><p class="tag" style="margin:0">Rodinná kronika v telefonu</p></div>
+    </div>
+    <div class="foot-links">
+      <p><a href="mailto:kontakt@rootkeep.net">kontakt@rootkeep.net</a></p>
+      <p><a href="../privacy/">Zásady ochrany soukromí</a> · <a href="../terms/">Podmínky užívání</a></p>
+      <p class="foot-legal">Provozovatel: Václav Vlček, IČO 70024626, č. p. 173, 739 04 Morávka</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
